@@ -1433,6 +1433,7 @@ export async function main(argv: string[] = process.argv): Promise<void> {
   program
     .name("acpx")
     .description("Headless CLI client for the Agent Client Protocol")
+    .version("0.1.13", "--version", "Print version")
     .enablePositionalOptions()
     .showHelpAfterError();
 
